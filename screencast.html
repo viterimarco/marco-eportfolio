@@ -76,6 +76,10 @@
             padding: 30px 24px 70px;
         }
 
+        section {
+            margin-bottom: 80px;
+        }
+
         .project-label {
             color: #9b7cff;
             font-weight: bold;
@@ -149,7 +153,7 @@
 
         .youtube-button {
             display: inline-block;
-            margin-top: 24px;
+            margin-top: 8px;
             padding: 11px 18px;
             background: #7652e8;
             color: white;
@@ -162,6 +166,12 @@
             background: #8d70ee;
         }
 
+        .divider {
+            border: none;
+            border-top: 1px solid #303344;
+            margin: 70px 0;
+        }
+
         footer {
             text-align: center;
             border-top: 1px solid #2d3040;
@@ -171,6 +181,7 @@
         }
     </style>
 </head>
+
 
 <body>
 
@@ -190,113 +201,252 @@
 
     <!-- HEADER -->
     <header>
-        <h1>Instructional <span class="accent">Screencast</span></h1>
-        <p>EME 6208 • Screencast Project • Adobe Premiere Pro</p>
+        <h1>Instructional <span class="accent">Screencasts</span></h1>
+        <p>EME 6208 • Traditional & AI Screencast Projects</p>
     </header>
 
 
-    <!-- MAIN CONTENT -->
     <main>
 
-        <span class="project-label">Screencast Project</span>
+        <!-- ====================================== -->
+        <!-- TRADITIONAL SCREENCAST -->
+        <!-- ====================================== -->
 
-        <h2>Basic Video Editing in Adobe Premiere Pro</h2>
+        <section>
 
-        <p class="intro">
-            This instructional screencast demonstrates several basic video
-            editing techniques in Adobe Premiere Pro. The tutorial covers
-            importing raw footage, arranging clips on the timeline, making
-            cuts, adding a Cross Dissolve transition, and adjusting music
-            volume so that it supports rather than overwhelms dialogue.
-        </p>
+            <span class="project-label">Traditional Screencast</span>
 
+            <h2>Basic Video Editing in Adobe Premiere Pro</h2>
 
-        <!-- YOUTUBE VIDEO -->
-        <div class="video-wrapper">
-
-            <iframe
-                src="https://www.youtube.com/embed/dvD17vxIbBo"
-                title="Basic Video Editing in Adobe Premiere Pro - Marco Viteri"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen>
-            </iframe>
-
-        </div>
-
-
-        <a class="youtube-button"
-           href="https://www.youtube.com/watch?v=dvD17vxIbBo"
-           target="_blank"
-           rel="noopener">
-            Watch on YouTube
-        </a>
-
-
-        <!-- PROJECT DESCRIPTION -->
-        <div class="card">
-
-            <h3>About This Screencast</h3>
-
-            <p>
-                For this project, I created a short instructional screencast
-                introducing several foundational editing techniques in Adobe
-                Premiere Pro.
+            <p class="intro">
+                This instructional screencast demonstrates several basic video
+                editing techniques in Adobe Premiere Pro, including importing
+                footage, arranging clips on the timeline, making cuts, adding
+                a Cross Dissolve transition, and adjusting music volume so it
+                does not overpower dialogue.
             </p>
 
-            <p>
-                I used raw footage from EditStock's free Bingo Night sample
-                project to demonstrate how footage can be imported into
-                Premiere, moved from the Project panel to the timeline, cut
-                into individual sections, and connected using a Cross
-                Dissolve transition.
+
+            <div class="video-wrapper">
+
+                <iframe
+                    src="https://www.youtube.com/embed/dvD17vxIbBo"
+                    title="Basic Video Editing in Adobe Premiere Pro - Marco Viteri"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+
+            <a class="youtube-button"
+               href="https://www.youtube.com/watch?v=dvD17vxIbBo"
+               target="_blank"
+               rel="noopener">
+                Watch on YouTube
+            </a>
+
+
+            <div class="card">
+
+                <h3>About This Screencast</h3>
+
+                <p>
+                    For this project, I created a short instructional
+                    screencast introducing several foundational editing
+                    techniques in Adobe Premiere Pro.
+                </p>
+
+                <p>
+                    I used raw footage from EditStock's free Bingo Night
+                    sample project to demonstrate how footage can be imported
+                    into Premiere, moved from the Project panel to the timeline,
+                    cut into individual sections, and connected using a Cross
+                    Dissolve transition.
+                </p>
+
+                <p>
+                    I also demonstrated how to adjust the volume of a music
+                    track so that it supports the scene without overpowering
+                    the dialogue. The completed screencast includes narration
+                    and instructional zoom effects to focus the viewer's
+                    attention on important areas of the Premiere interface.
+                </p>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <strong>Software</strong>
+                    Adobe Premiere Pro
+                </div>
+
+                <div class="detail-box">
+                    <strong>Footage</strong>
+                    EditStock – Bingo Night
+                </div>
+
+                <div class="detail-box">
+                    <strong>Skills Demonstrated</strong>
+                    Importing, cutting, transitions, and audio levels
+                </div>
+
+                <div class="detail-box">
+                    <strong>Screencast Effects</strong>
+                    Zooming and instructional focus
+                </div>
+
+                <div class="detail-box">
+                    <strong>Narration</strong>
+                    Recorded by Marco Viteri
+                </div>
+
+                <div class="detail-box">
+                    <strong>Purpose</strong>
+                    Beginner video editing instruction
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <hr class="divider">
+
+
+        <!-- ====================================== -->
+        <!-- AI SCREENCAST -->
+        <!-- ====================================== -->
+
+        <section>
+
+            <span class="project-label">AI Screencast</span>
+
+            <h2>Exploring AI Video Production with Adobe Firefly</h2>
+
+            <p class="intro">
+                This screencast provides an overview of Adobe Firefly's
+                AI video-generation tools, including text-to-video,
+                image-to-video, generation settings, and potential uses
+                for creating educational video content.
             </p>
 
-            <p>
-                I also demonstrated how to adjust the volume of a music track
-                so that it supports the scene without overpowering the
-                dialogue. The completed screencast includes narration and
-                instructional zoom effects to focus the viewer's attention
-                on important areas of the Premiere interface.
-            </p>
 
-        </div>
+            <div class="video-wrapper">
 
+                <iframe
+                    src="https://www.youtube.com/embed/wFuXJU0seP8"
+                    title="Adobe Firefly AI Video Production Screencast - Marco Viteri"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
 
-        <!-- PROJECT DETAILS -->
-        <div class="details">
-
-            <div class="detail-box">
-                <strong>Software</strong>
-                Adobe Premiere Pro
             </div>
 
-            <div class="detail-box">
-                <strong>Footage</strong>
-                EditStock – Bingo Night
+
+            <a class="youtube-button"
+               href="https://youtu.be/wFuXJU0seP8"
+               target="_blank"
+               rel="noopener">
+                Watch on YouTube
+            </a>
+
+
+            <div class="card">
+
+                <h3>Educational Value Reflection</h3>
+
+                <p>
+                    For the AI screencast, I chose Adobe Firefly and focused
+                    on its video-generation tools. The thing that immediately
+                    stands out is how quickly you can go from an idea to
+                    something that actually resembles a finished video.
+                    Normally, if I wanted a specific shot, I would either
+                    have to film it myself, find stock footage, create some
+                    kind of animation, or convince somebody else to do one
+                    of those things for me. With Firefly, I can basically
+                    describe what I want and see what happens.
+                </p>
+
+                <p>
+                    For education, I can see this being incredibly useful.
+                    A teacher could create a quick science visualization,
+                    a historical scene, an introduction to a lesson, or
+                    some B-roll for an instructional video without needing
+                    a camera crew and a small Hollywood budget. I also like
+                    the Image to Video feature because it means you can
+                    start with something you already have—a photograph,
+                    illustration, or graphic—and give it some movement
+                    instead of leaving it as another static image on a
+                    PowerPoint slide.
+                </p>
+
+                <p>
+                    Of course, the downside is that AI still has its own
+                    ideas about what you meant. Sometimes it gives you
+                    something impressive on the first try, and sometimes
+                    you look at the result and wonder whether you and the
+                    AI were even having the same conversation. That is the
+                    biggest limitation for me. It is fast, but you give up
+                    some of the precise control you get from traditional
+                    video and animation software. For educational content,
+                    that also means I would never just generate something
+                    and assume it is accurate because it looks convincing.
+                </p>
+
+                <p>
+                    Overall, I see Firefly as another tool in the toolbox
+                    rather than something that replaces traditional video
+                    production. I would absolutely use it to create ideas,
+                    visuals, or footage that would otherwise be difficult
+                    to produce. But I would still want to bring those pieces
+                    into an editor, check the accuracy, and make the final
+                    decisions myself. For me, that combination of AI speed
+                    and human control is probably where the real value is.
+                </p>
+
             </div>
 
-            <div class="detail-box">
-                <strong>Skills Demonstrated</strong>
-                Importing, cutting, transitions, and audio levels
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <strong>AI Application</strong>
+                    Adobe Firefly
+                </div>
+
+                <div class="detail-box">
+                    <strong>Video Features</strong>
+                    Text-to-video and image-to-video
+                </div>
+
+                <div class="detail-box">
+                    <strong>Educational Uses</strong>
+                    Visualizations, B-roll, lesson introductions, and demonstrations
+                </div>
+
+                <div class="detail-box">
+                    <strong>Screencast Effects</strong>
+                    Zooming and instructional focus
+                </div>
+
+                <div class="detail-box">
+                    <strong>Narration</strong>
+                    Recorded by Marco Viteri
+                </div>
+
+                <div class="detail-box">
+                    <strong>Focus</strong>
+                    AI-assisted educational video production
+                </div>
+
             </div>
 
-            <div class="detail-box">
-                <strong>Screencast Effects</strong>
-                Zooming and instructional focus
-            </div>
-
-            <div class="detail-box">
-                <strong>Narration</strong>
-                Recorded by Marco Viteri
-            </div>
-
-            <div class="detail-box">
-                <strong>Purpose</strong>
-                Beginner video editing instruction
-            </div>
-
-        </div>
+        </section>
 
     </main>
 
