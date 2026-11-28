@@ -1,366 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Screencast | Marco Viteri</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background: #11131a;
-            color: #f4f4f6;
-            line-height: 1.6;
-        }
-
-        nav {
-            background: #090a0f;
-            border-bottom: 1px solid #2d3040;
-        }
-
-        .nav-container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 16px 24px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-        }
-
-        nav a {
-            color: #d7d7df;
-            text-decoration: none;
-            padding: 8px 12px;
-            border-radius: 6px;
-            font-size: 0.95rem;
-        }
-
-        nav a:hover,
-        nav a.active {
-            background: #7652e8;
-            color: white;
-        }
-
-        header {
-            text-align: center;
-            padding: 70px 24px 45px;
-            background: linear-gradient(180deg, #171926 0%, #11131a 100%);
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: clamp(2.3rem, 6vw, 4rem);
-        }
-
-        header p {
-            color: #b9bac5;
-            font-size: 1.1rem;
-            margin-top: 12px;
-        }
-
-        .accent {
-            color: #9b7cff;
-        }
-
-        main {
-            max-width: 1000px;
-            margin: auto;
-            padding: 30px 24px 70px;
-        }
-
-        section {
-            margin-bottom: 80px;
-        }
-
-        .project-label {
-            color: #9b7cff;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-size: 0.85rem;
-        }
-
-        h2 {
-            font-size: 2rem;
-            margin: 8px 0 12px;
-        }
-
-        h3 {
-            color: #c7b8ff;
-            margin-top: 0;
-        }
-
-        .intro {
-            color: #c4c5ce;
-            max-width: 800px;
-            font-size: 1.05rem;
-        }
-
-        .video-wrapper {
-            position: relative;
-            width: 100%;
-            padding-bottom: 56.25%;
-            margin: 32px 0;
-            border-radius: 12px;
-            overflow: hidden;
-            background: black;
-            border: 1px solid #343747;
-        }
-
-        .video-wrapper iframe {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            top: 0;
-            left: 0;
-        }
-
-        .card {
-            background: #191c26;
-            border: 1px solid #303344;
-            border-radius: 12px;
-            padding: 26px;
-            margin-top: 24px;
-        }
-
-        .details {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 14px;
-            margin-top: 20px;
-        }
-
-        .detail-box {
-            background: #12141c;
-            border: 1px solid #303344;
-            padding: 18px;
-            border-radius: 10px;
-        }
-
-        .detail-box strong {
-            display: block;
-            color: #9b7cff;
-            margin-bottom: 5px;
-        }
-
-        .youtube-button {
-            display: inline-block;
-            margin-top: 8px;
-            padding: 11px 18px;
-            background: #7652e8;
-            color: white;
-            text-decoration: none;
-            border-radius: 7px;
-            font-weight: bold;
-        }
-
-        .youtube-button:hover {
-            background: #8d70ee;
-        }
-
-        .divider {
-            border: none;
-            border-top: 1px solid #303344;
-            margin: 70px 0;
-        }
-
-        footer {
-            text-align: center;
-            border-top: 1px solid #2d3040;
-            padding: 28px;
-            color: #858794;
-            font-size: 0.9rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instructional Screencasts | Marco Viteri</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
-
 <body>
+<div id="wrapper">
+<div id="menu-wrapper"><nav id="menu" class="container" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="image.html">Image Editing</a></li><li><a href="web.html">Web Design</a></li><li><a href="portfolio.html">E-Portfolio</a></li><li><a href="video.html">Video Production</a></li><li><a href="animation.html">Animation</a></li><li class="current_page_item"><a href="screencast.html" aria-current="page">Screencast</a></li><li><a href="mobile.html">Mobile App</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div>
+<header id="logo" class="container"><h1>Instructional Screencasts</h1><p>Projects 7 & 8 • Traditional and AI Screencasts</p></header>
+<main class="project-main container">
 
-    <!-- NAVIGATION -->
-    <nav>
-        <div class="nav-container">
-            <a href="index.html">About</a>
-            <a href="image.html">Image Editing</a>
-            <a href="web.html">Web Design</a>
-            <a href="video.html">Video Production</a>
-            <a href="animation.html">Animation</a>
-            <a href="screencast.html" class="active">Screencast</a>
-            <a href="contact.html">Contact Me</a>
-        </div>
-    </nav>
-
-
-    <!-- HEADER -->
-    <header>
-        <h1>Instructional <span class="accent">Screencasts</span></h1>
-        <p>EME 6208 • Traditional & AI Screencast Projects</p>
-    </header>
-
-
-    <main>
-
-        <!-- ====================================== -->
-        <!-- TRADITIONAL SCREENCAST -->
-        <!-- ====================================== -->
-
-        <section>
-
-            <span class="project-label">Traditional Screencast</span>
-
-            <h2>Basic Video Editing in Adobe Premiere Pro</h2>
-
-            <p class="intro">
+<!-- ====================================== -->
+<!-- TRADITIONAL SCREENCAST -->
+<!-- ====================================== -->
+<section>
+<span class="project-label">Traditional Screencast</span>
+<h2>Basic Video Editing in Adobe Premiere Pro</h2>
+<p class="intro">
                 This instructional screencast demonstrates several basic video
                 editing techniques in Adobe Premiere Pro, including importing
                 footage, arranging clips on the timeline, making cuts, adding
                 a Cross Dissolve transition, and adjusting music volume so it
                 does not overpower dialogue.
             </p>
-
-
-            <div class="video-wrapper">
-
-                <iframe
-                    src="https://www.youtube.com/embed/dvD17vxIbBo"
-                    title="Basic Video Editing in Adobe Premiere Pro - Marco Viteri"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-            <a class="youtube-button"
-               href="https://www.youtube.com/watch?v=dvD17vxIbBo"
-               target="_blank"
-               rel="noopener">
+<div class="video-wrapper">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/dvD17vxIbBo" title="Basic Video Editing in Adobe Premiere Pro - Marco Viteri">
+</iframe>
+</div>
+<a class="youtube-button" href="https://www.youtube.com/watch?v=dvD17vxIbBo" rel="noopener" target="_blank">
                 Watch on YouTube
             </a>
-
-
-            <div class="card">
-
-                <h3>About This Screencast</h3>
-
-                <p>
+<div class="card">
+<h3>About This Screencast</h3>
+<p>
                     For this project, I created a short instructional
                     screencast introducing several foundational editing
                     techniques in Adobe Premiere Pro.
                 </p>
-
-                <p>
+<p>
                     I used raw footage from EditStock's free Bingo Night
                     sample project to demonstrate how footage can be imported
                     into Premiere, moved from the Project panel to the timeline,
                     cut into individual sections, and connected using a Cross
                     Dissolve transition.
                 </p>
-
-                <p>
+<p>
                     I also demonstrated how to adjust the volume of a music
                     track so that it supports the scene without overpowering
                     the dialogue. The completed screencast includes narration
                     and instructional zoom effects to focus the viewer's
                     attention on important areas of the Premiere interface.
                 </p>
-
-            </div>
-
-
-            <div class="details">
-
-                <div class="detail-box">
-                    <strong>Software</strong>
+<p>The process reminded me that knowing how to use editing software and knowing how to teach someone to use it are two different skills. I had to simplify the sequence, focus the screen on the relevant controls, and pace the narration around the actions a beginner would need to follow.</p></div>
+<div class="details">
+<div class="detail-box">
+<strong>Software</strong>
                     Adobe Premiere Pro
                 </div>
-
-                <div class="detail-box">
-                    <strong>Footage</strong>
+<div class="detail-box">
+<strong>Footage</strong>
                     EditStock – Bingo Night
                 </div>
-
-                <div class="detail-box">
-                    <strong>Skills Demonstrated</strong>
+<div class="detail-box">
+<strong>Skills Demonstrated</strong>
                     Importing, cutting, transitions, and audio levels
                 </div>
-
-                <div class="detail-box">
-                    <strong>Screencast Effects</strong>
+<div class="detail-box">
+<strong>Screencast Effects</strong>
                     Zooming and instructional focus
                 </div>
-
-                <div class="detail-box">
-                    <strong>Narration</strong>
+<div class="detail-box">
+<strong>Narration</strong>
                     Recorded by Marco Viteri
                 </div>
-
-                <div class="detail-box">
-                    <strong>Purpose</strong>
+<div class="detail-box">
+<strong>Purpose</strong>
                     Beginner video editing instruction
                 </div>
-
-            </div>
-
-        </section>
-
-
-        <hr class="divider">
-
-
-        <!-- ====================================== -->
-        <!-- AI SCREENCAST -->
-        <!-- ====================================== -->
-
-        <section>
-
-            <span class="project-label">AI Screencast</span>
-
-            <h2>Exploring AI Video Production with Adobe Firefly</h2>
-
-            <p class="intro">
+</div>
+</section>
+<hr class="divider"/>
+<!-- ====================================== -->
+<!-- AI SCREENCAST -->
+<!-- ====================================== -->
+<section>
+<span class="project-label">AI Screencast</span>
+<h2>Exploring AI Video Production with Adobe Firefly</h2>
+<p class="intro">
                 This screencast provides an overview of Adobe Firefly's
                 AI video-generation tools, including text-to-video,
                 image-to-video, generation settings, and potential uses
                 for creating educational video content.
             </p>
-
-
-            <div class="video-wrapper">
-
-                <iframe
-                    src="https://www.youtube.com/embed/wFuXJU0seP8"
-                    title="Adobe Firefly AI Video Production Screencast - Marco Viteri"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-            <a class="youtube-button"
-               href="https://youtu.be/wFuXJU0seP8"
-               target="_blank"
-               rel="noopener">
+<div class="video-wrapper">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/wFuXJU0seP8" title="Adobe Firefly AI Video Production Screencast - Marco Viteri">
+</iframe>
+</div>
+<a class="youtube-button" href="https://youtu.be/wFuXJU0seP8" rel="noopener" target="_blank">
                 Watch on YouTube
             </a>
-
-
-            <div class="card">
-
-                <h3>Educational Value Reflection</h3>
-
-                <p>
+<div class="card">
+<h3>Educational Value Reflection</h3>
+<p>
                     For the AI screencast, I chose Adobe Firefly and focused
                     on its video-generation tools. The thing that immediately
                     stands out is how quickly you can go from an idea to
@@ -371,8 +114,7 @@
                     of those things for me. With Firefly, I can basically
                     describe what I want and see what happens.
                 </p>
-
-                <p>
+<p>
                     For education, I can see this being incredibly useful.
                     A teacher could create a quick science visualization,
                     a historical scene, an introduction to a lesson, or
@@ -384,8 +126,7 @@
                     instead of leaving it as another static image on a
                     PowerPoint slide.
                 </p>
-
-                <p>
+<p>
                     Of course, the downside is that AI still has its own
                     ideas about what you meant. Sometimes it gives you
                     something impressive on the first try, and sometimes
@@ -397,8 +138,7 @@
                     that also means I would never just generate something
                     and assume it is accurate because it looks convincing.
                 </p>
-
-                <p>
+<p>
                     Overall, I see Firefly as another tool in the toolbox
                     rather than something that replaces traditional video
                     production. I would absolutely use it to create ideas,
@@ -408,53 +148,37 @@
                     decisions myself. For me, that combination of AI speed
                     and human control is probably where the real value is.
                 </p>
-
-            </div>
-
-
-            <div class="details">
-
-                <div class="detail-box">
-                    <strong>AI Application</strong>
+</div>
+<div class="details">
+<div class="detail-box">
+<strong>AI Application</strong>
                     Adobe Firefly
                 </div>
-
-                <div class="detail-box">
-                    <strong>Video Features</strong>
+<div class="detail-box">
+<strong>Video Features</strong>
                     Text-to-video and image-to-video
                 </div>
-
-                <div class="detail-box">
-                    <strong>Educational Uses</strong>
+<div class="detail-box">
+<strong>Educational Uses</strong>
                     Visualizations, B-roll, lesson introductions, and demonstrations
                 </div>
-
-                <div class="detail-box">
-                    <strong>Screencast Effects</strong>
+<div class="detail-box">
+<strong>Screencast Effects</strong>
                     Zooming and instructional focus
                 </div>
-
-                <div class="detail-box">
-                    <strong>Narration</strong>
+<div class="detail-box">
+<strong>Narration</strong>
                     Recorded by Marco Viteri
                 </div>
-
-                <div class="detail-box">
-                    <strong>Focus</strong>
+<div class="detail-box">
+<strong>Focus</strong>
                     AI-assisted educational video production
                 </div>
+</div>
+</section>
 
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <footer>
-        © 2026 Marco Viteri • EME 6208 Educational Technology Portfolio
-    </footer>
-
+</main>
+</div>
+<footer id="footer"><p>© 2026 Marco Viteri | EME 6208 | University of Florida</p><p><a href="https://education.ufl.edu/educational-technology/" target="_blank" rel="noopener">University of Florida — Educational Technology</a></p><p class="footer-tagline">Education • Multimedia • Instructional Design</p></footer>
 </body>
-
 </html>
